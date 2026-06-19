@@ -35,7 +35,7 @@
   "dependencies": {
     "@3d-dice/dice-box": "^1.1.4",
     "@firebase/app-types": "^0.9.5",
-    "@getbrevo/brevo": "^2.2.0",
+    "@getbrevo/brevo": "^5.0.4",
     "@nuxt/devtools-kit": "^3.1.1",
     "@nuxt/kit": "^3.13.2",
     "@nuxt/schema": "^3.13.2",
