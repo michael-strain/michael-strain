@@ -26,7 +26,7 @@
     "nuxt-tiptap-editor": "^3.4.0",
     "nuxt-vuefire": "^1.1.2",
     "pinia": "^3.0.4",
-    "postcss": "^8.4.33",
+    "postcss": "^8.5.25",
     "tailwindcss": "^3.4.13",
     "vuefire": "^3.2.3",
     "vuetify": "^4.0.0",
